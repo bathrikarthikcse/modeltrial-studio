@@ -1,0 +1,32 @@
+# Dependencies & build output
+node_modules/
+build/
+dist/
+coverage/
+
+# Environment & local secrets
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# Platform & local caches
+.aistudio/
+.cache/
+.vite/
+.vitest/
+.bun/
+.playwright-cli/
+
+# Logs & temporary files
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.tmp
+MLBench-GitHub-Ready.zip
+
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini

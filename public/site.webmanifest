@@ -1,0 +1,24 @@
+{
+  "name": "MLBench — Machine Learning Experimentation Studio",
+  "short_name": "MLBench",
+  "description": "An interactive Machine Learning Experimentation Studio by Campus Fern. Explore Data. Experiment with Models. Understand Every Result.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#09090F",
+  "theme_color": "#09090F",
+  "icons": [
+    {
+      "src": "./assets/mlbench-icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
